@@ -1,0 +1,4 @@
+Name: Jagruti Barbade
+PRN: 20240812008
+Year: BTech First Year
+Subject: Cloud Automations and DevOps
